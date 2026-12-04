@@ -1,5 +1,5 @@
 # part1
-with open("test") as file:
+with open("input") as file:
     trees = []
     field = []
     for y, line in enumerate(file):
